@@ -13,8 +13,8 @@ This is a quick start Blazor project that demonstrates how to customize the edit
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
@@ -27,13 +27,19 @@ This is a quick start Blazor project that demonstrates how to customize the edit
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `CustomEditorWindow.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd customize-the-editor-window-using-templates-in-blazor-scheduler
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
@@ -47,7 +53,7 @@ Open the URL displayed in the terminal after the application starts.
 * **Scheduler Getting Started**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/getting-started-with-server-app
 * **Editor Template Documentation**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/editor-template#event-editor
 
-## Key Components
+## Key components
 
 This project demonstrates the use of the following Syncfusion Blazor components:
 
